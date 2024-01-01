@@ -13,8 +13,8 @@
 * [diffIns](diffIns)
 * [diffComp](diffComp)
 * [HaploCNV](HaploCNV)
-* [PhasingBam](PhasingBam)
-* [PhasingNewHiC](PhasingNewHiC)
+* [phasingBam](PhasingBam)
+* [phasingNewHiC](PhasingNewHiC)
 
 # General
 * [FAQs](FAQs)
