@@ -1,11 +1,11 @@
 # HaploC-tools user manual (under dev)
 ### Haplotype-specific Chromatin Conformation analysis tools contain a collection of modules to 
 1. Derive whole-chromosome haplotype from chromosome conformation capture (Hi-C) experiments ([HaploC](HaploC))
-2. Generate unphased and phased (i.e., haplotype-specific) Hi-C maps ([HaploC](HaploC)) and [PhasingNewHiC](PhasingNewHiC)
+2. Generate unphased and phased (i.e., haplotype-specific) Hi-C maps ([HaploC](HaploC)) and [phasingNewHiC](PhasingNewHiC)
 3. Infer haplotype-resolved copy number status ([HaploCNV](HaploCNV))
 4. Compare chromatin insulation between homologous chromosomes ([diffIns](diffIns))
 5. Compare  compartment organization between homologous chromosomes ([diffComp](diffComp))
-6. Phase any other type of sequencing data derived from the same individual (e.g., ChiP-Seq, RNA-seq, Repli-Seq etc.) for downstream allelic-specific analyses ([PhasingBam](PhasingBam))
+6. Phase any other type of sequencing data derived from the same individual (e.g., ChiP-Seq, RNA-seq, Repli-Seq etc.) for downstream allelic-specific analyses ([phasingBam](PhasingBam))
 
 <img src="./images/HaploC-tools.png" alt="HaploCNV methods" width="90%" height="90%">
 
