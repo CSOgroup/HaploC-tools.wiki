@@ -5,7 +5,7 @@
 * [Run HaploC-tools with slurm](Run-HaploC-tools-with-slurm)
 * [Run HaploC-tools without slurm](Run-HaploC-tools-without-slurm)
 * [Downstream-analysis](Downstream-analysis)
-* [HaploC + downstream-analysis](HaploC + downstream-analysis)
+* [HaploC + downstream-analysis](HaploC-downstream-analysis)
 
 
 # Modules
