@@ -42,9 +42,7 @@ diffIns/
 | **log2diffIns.bedgraph**                | a .bedgraph file containing the difference of insulation score (log2(ins_pat/ins_mat)) at each bin between 'pat' and 'mat' Hi-C map
 
 
-All .bedgraph files can be view directly through IGV:
-
-![Alt text](./img/IGV_results.png "IGV")
+All .bedgraph files can be view directly through IGV
 
 ## Run time:
 For the computational requirement, running diffIns on the xx Hi-C dataset at bin size of 25kb it took **xx minutes** (server information: 40 cores, 64GB Ram, Intel(R) Xeon(R) Silver 4210 CPU @ 2.20GHz). The evaluation was done using a single core although diffIns can be run in a parallel manner.
