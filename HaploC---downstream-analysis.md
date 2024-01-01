@@ -1,4 +1,4 @@
-We also provided the option to run HaploC followed by downstream analysis together. This is achieved by setting `-x true`
+We also provided the option to run [HaploC](Run-HaploC-tools-with-slurm) followed by [Downstream-analysis](Downstream-analysis) together. This is achieved by setting `-x true`
 
 ### Example usage on a demo dataset with default settings
 ```
