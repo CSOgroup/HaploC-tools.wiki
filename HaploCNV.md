@@ -2,8 +2,6 @@
 
 HaploCNV is a method that combines information of raw Hi-C coverage (unphased) and haplotype-specific Hi-C coverage to infer copy number status (CN) at both diploid and haploid level
 
-<img src="./images/HaploCNV_method.png" alt="HaploCNV methods" width="90%" height="90%">
-
 ## Usage
 ```
 HaploC-tools/bin/downstreams.sh --help
