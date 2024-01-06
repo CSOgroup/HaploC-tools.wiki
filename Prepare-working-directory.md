@@ -16,7 +16,7 @@ wk_dir/
 repo_dir=HaploC-tools
 maxIS=1,2,5,10,20,50,100
 genome_version=hg19
-n_bwa_thread=30
+thread4bwa=30
 enzyme=MboI
 sizeGb=5
 x=30
@@ -28,6 +28,7 @@ x=30
 | **repo_dir**                | The full path to the `HaploC-tools ` repository
 | **maxIS**                | different maximum insert size to be used by HapCUT2
 | **genome_version**                | Version of the reference genome. Currently supported: `hg19` and `mm10`. When using `mm10`, no population phasing will be conducted in HapCUT2. Other genome will be added soon
+| **thread4bwa**                | Number of threads for Hi-C read alignment using bwa
 | **enzyme**                | Cutting enzyme used in the Hi-C experiment
 | **sizeGb**                | Split Hi-C fastq files into chunks of at most 5Gb size. Each chunk is then processed in parallel for several of the `HaploC` process
 | **x**                | When calling SNPs, using a subset of Hi-C reads to reach coverage of `x`
