@@ -3,7 +3,7 @@
 1. Clone the repository: `git clone https://github.com/CSOgroup/HaploC-tools.git`
 2. Download data files required by `HaploC-tools` (1000 Genomes reference panel haplotypes, genomic reference data) and put (or link) it under `HaploC-tools`. The data files can be downloaded from [zenodo](https://zenodo.org/records/10446020).
 
-```{bash}
+```bash
 # Within the HaploC-tools folder run:
 wget --content-disposition https://zenodo.org/records/10446020/files/demo_data.tar.gz?download=1
 wget --content-disposition https://zenodo.org/records/10446020/files/genomicData.tar.gz?download=1
@@ -15,7 +15,7 @@ tar -xvzf genomicData.tar.gz
 
 
 3. Create conda environment with specified dependencies
-```{bash}
+```bash
 conda env create -f HaploC-tools/environments/env_HapCUT2.yml # environment required for HapCUT2-based operations
 conda env create -f HaploC-tools/environments/env_nHapCUT2.yml # environment required for all other operations
 ```
@@ -39,20 +39,20 @@ To fasten up the procedure, you can consider using [mamba](https://mamba.readthe
 * strawr (>= 0.0.9)
 > Also install CALDER R packages under the nHapCUT2 environment:
 
-```{r}
+```r
 install.packages("HaploC-tools/CALDER2/", repos = NULL, type = "source")
 ```
 
 Packages can be installed and checked with the following steps:
 
 First, activate the `nHapCUT2` env.
-```{bash}
+```bash
 conda activate nHapCUT2
 ```
 
 Next, execute the following:
 
-```{r}
+```r
 install_if_needed <- function(package, version = NULL) {
     if (!require(package, character.only = TRUE)) {
         if (!is.null(version)) {
