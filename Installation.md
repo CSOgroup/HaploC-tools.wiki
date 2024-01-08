@@ -5,13 +5,19 @@
 
 ```bash
 # Within the HaploC-tools folder run:
-wget --content-disposition https://zenodo.org/records/10446020/files/demo_data.tar.gz?download=1
-wget --content-disposition https://zenodo.org/records/10446020/files/genomicData.tar.gz?download=1
 
-tar -xvzf demo_data.tar.gz
+wget --content-disposition https://zenodo.org/records/10446020/files/genomicData.tar.gz?download=1
 tar -xvzf genomicData.tar.gz
 
 ```
+
+You can also get a demo data folder to test `HaploC-tools` with:
+
+```
+wget --content-disposition https://zenodo.org/records/10446020/files/demo_data.tar.gz?download=1
+tar -xvzf demo_data.tar.gz
+```
+This can be saved outside the `HaploC-tools` folder and be used in the following steps to run an end-to-end analysis.
 
 
 3. Create conda environment with specified dependencies
