@@ -38,7 +38,7 @@ x=30
 | **sizeGb**                | Split Hi-C fastq files into chunks of at most 5Gb size. Each chunk is then processed in parallel for several of the `HaploC` process
 | **x**                | When calling SNPs, using a subset of Hi-C reads to reach coverage of `x`
 
-A demo working directory (containing Hi-C reads of chr14 and chr18 from the WSU cell line) can be downloaded from [zenodo](https://zenodo.org/records/10446020). Follow this [guideline](https://ict.ipbes.net/ipbes-ict-guide/data-and-knowledge-management/technical-guidelines/zenodo) to enable command line download (section V)
+A demo working directory (containing Hi-C reads of chr14 and chr18 from the WSU cell line) can be downloaded from [zenodo](https://zenodo.org/records/10446020) as outlined in the previous section. Follow this [guideline](https://ict.ipbes.net/ipbes-ict-guide/data-and-knowledge-management/technical-guidelines/zenodo) to enable command line download (section V).
 
 
 ### Next steps
