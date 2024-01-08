@@ -7,6 +7,10 @@
 # Within the HaploC-tools folder run:
 wget --content-disposition https://zenodo.org/records/10446020/files/demo_data.tar.gz?download=1
 wget --content-disposition https://zenodo.org/records/10446020/files/genomicData.tar.gz?download=1
+
+tar -xvzf demo_data.tar.gz
+tar -xvzf genomicData.tar.gz
+
 ```
 
 
