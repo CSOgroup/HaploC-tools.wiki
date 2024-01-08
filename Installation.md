@@ -42,8 +42,98 @@ To fasten up the procedure, you can consider using [mamba](https://mamba.readthe
 install.packages("HaploC-tools/CALDER2/", repos = NULL, type = "source")
 ```
 
+Packages can be installed and checked with the following steps:
 
+First, activate the `nHapCUT2` env.
+```
+conda activate nHapCUT2
+```
 
+Next, execute the following:
+
+```
+install_if_needed <- function(package, version = NULL) {
+    if (!require(package, character.only = TRUE)) {
+        if (!is.null(version)) {
+            package <- paste0(package, "_", version)
+        }
+        install.packages(package, dependencies = TRUE)
+    }
+}
+
+if (!requireNamespace("BiocManager", quietly = TRUE)) {
+    install.packages("BiocManager")
+}
+
+cran_packages <-
+    c(
+        "R.utils",
+        "doParallel",
+        "ape",
+        "dendextend",
+        "fitdistrplus",
+        "Matrix",
+        "rARPACK",
+        "factoextra",
+        "data.table",
+        "fields",
+        "ggplot2",
+        "strawr"
+    )
+
+## Install igraph with conda as it requires specific libraries
+system("conda install conda-forge::r-igraph")
+
+bioconductor_packages <- c("GenomicRanges")
+
+for (pkg in cran_packages) {
+    install_if_needed(pkg)
+}
+
+for (pkg in bioconductor_packages) {
+    BiocManager::install(pkg)
+}
+
+# Install calder
+install.packages("./HaploC-tools/CALDER2/", repos = NULL, type = "source")
+
+## Check
+
+pkgs <- c(cran_packages, bioconductor_packages, "CALDER")
+
+check_package <- function(package) {
+    if (!require(package, character.only = TRUE)) {
+        cat(sprintf("Package '%s' is not installed.\n", package))
+        return(FALSE)
+    } else {
+        cat(sprintf("Package '%s' is installed. ", package))
+        success <- require(package, character.only = TRUE)
+        if (success) {
+            cat("Loading successful.\n")
+            return(TRUE)
+        } else {
+            cat("Loading failed.\n")
+            return(FALSE)
+        }
+    }
+}
+
+# Check each package
+results <- sapply(pkgs, check_package)
+
+# Print summary
+cat("\nSummary of package checks:\n")
+print(results)
+
+if (all(results)) {
+    print("All packages correctly installed!")
+} else {
+    print("Some packages can't be loaded or installed, please check.")
+}
+
+```
+Please ensure you are in the directory containing `HaploC-tools` to install `CALDER` based on its path successfully.
+If all packages are installed and working properly, you should get the "All packages correctly installed!" message, and you can proceed.
 
 ## Next steps
 * [Prepare working directory](Prepare-working-directory)
