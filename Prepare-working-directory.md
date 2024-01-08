@@ -20,7 +20,12 @@ thread4bwa=30
 enzyme=MboI
 sizeGb=5
 x=30
+
 ```
+
+> Make sure that the config file ends with an empty line.
+
+
 ## Parameters in configuration file:
 
 | Name              | Description |  
