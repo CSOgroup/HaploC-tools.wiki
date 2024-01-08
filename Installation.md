@@ -1,7 +1,14 @@
 ## Follow the following steps to set up the environment for running HaploC tools
 
 1. Clone the repository: `git clone https://github.com/CSOgroup/HaploC-tools.git`
-2. Download data files required by `HaploC-tools` (1000 Genomes reference panel haplotypes, genomic reference data) and put (or link) it under `HaploC-tools`. The data files can be downloaded from [zenodo](https://zenodo.org/records/10446020). Follow this [guideline](https://ict.ipbes.net/ipbes-ict-guide/data-and-knowledge-management/technical-guidelines/zenodo) to enable command line download (section V)
+2. Download data files required by `HaploC-tools` (1000 Genomes reference panel haplotypes, genomic reference data) and put (or link) it under `HaploC-tools`. The data files can be downloaded from [zenodo](https://zenodo.org/records/10446020).
+
+```
+# Within the HaploC-tools folder run:
+wget --content-disposition https://zenodo.org/records/10446020/files/demo_data.tar.gz?download=1
+wget --content-disposition https://zenodo.org/records/10446020/files/genomicData.tar.gz?download=1
+```
+
 
 3. Create conda environment with specified dependencies
 ```
