@@ -5,12 +5,12 @@ Once SNPs have been phased into whole-chromosome haplotypes, they can be used to
 ## Usage
 We provide a one-line command for this process:
 ```bash
-conda run -n nHapCUT2 HaploC-tools/bin/phasing_bam.sh -d $wk_dir -b unphased.bam
+conda run -n nHapCUT2 HaploC-tools/bin/phasing_bam.sh -d $wk_dir -b ./path/to/unphased.bam
 ```
 
 ## Examples
 ```bash
-conda run -n nHapCUT2 HaploC-tools/bin/phasing_bam.sh -d demo_data -b WSU_H3K27ac.bam
+conda run -n nHapCUT2 HaploC-tools/bin/phasing_bam.sh -d demo_data -b ./demo_data/bam2phase/WSU_H3K27ac.bam
 ```
 
 
