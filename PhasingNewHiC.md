@@ -4,12 +4,12 @@ After deriving the haplotype using HaploC from a Hi-C dataset, this haplotype in
 
 ## Usage
 
-Phasing new Hi-C data using pre-existing haplotypes, it involves all steps of HaploC, except SNP calling and haplotype inference. This can be summarized in three steps
+Phasing new Hi-C data using pre-existing haplotypes involves all steps of HaploC, except SNP calling and haplotype inference. This can be summarized in three steps.
 1. **Create new_hic Folder**: Set up a folder named 'new_hic' with the configuration file and fastq files.
-2. **Link to phased_hic**: Establish a softlink from the SNP and haplotype folder in 'phased_hic' to the 'new_hic' folder.
+2. **Link to phased_hic**: Establish a soft link from the SNP and haplotype folder in 'phased_hic' to the 'new_hic' folder.
 3. **Run HaploC Steps**: Execute all HaploC steps, omitting SNP calling and haplotype inference.
 
-We provide a one line command for this process:
+We provide a one-line command for this process:
 ```
 phasing_new_hic_slurm.sh -d $wk_dir -p $phased_dir ## slurm version
 phasing_new_hic_cpu.sh -d $wk_dir -p $phased_dir ## cpu version
