@@ -1,4 +1,4 @@
-# HaploC-tools user manual (under dev)
+# HaploC-tools user manual
 ### Haplotype-specific Chromatin Conformation analysis tools contain a collection of modules to 
 1. Derive whole-chromosome haplotype from chromosome conformation capture (Hi-C) experiments ([HaploC](HaploC))
 2. Generate unphased and phased (i.e., haplotype-specific) Hi-C maps ([HaploC](HaploC)) and [phasingNewHiC](PhasingNewHiC)
