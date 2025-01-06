@@ -7,9 +7,11 @@
 5. Compare  compartment organization between homologous chromosomes ([HaploCalder](HaploCalder))
 6. Phase any other type of sequencing data derived from the same individual (e.g., ChiP-Seq, RNA-seq, Repli-Seq etc.) for downstream allelic-specific analyses ([phasingBam](PhasingBam))
 
-<img src="./images/HaploCtools_schematic.png" alt="HaploCNV schematic" width="90%" height="90%">
 
-<img src="./images/HaploC-tools.png" alt="HaploCNV workflow" width="90%" height="90%">
+![HaploC-tools schematic](https://github.com/user-attachments/assets/c54ae062-eb4e-4a2e-9b4f-7c276f2e72bf)
+
+
+<img src="./images/HaploC-tools.png" alt="HaploC-tools workflow" width="90%" height="90%">
 
 
 ### Follow the steps below to get started:
