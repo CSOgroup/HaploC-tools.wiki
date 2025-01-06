@@ -1,6 +1,6 @@
 ## Introduction
 
-diffComp detects significant differences in chromatin compartment organization between the two haplotypes. It contains three main steps
+HaploCalder detects significant differences in chromatin compartment organization between the two haplotypes. It contains three main steps
 1. Region selection for compartment inference
 2. Bin size selection
 3. Differential compartment calls
@@ -20,7 +20,7 @@ conda run -n nHapCUT2 HaploC-tools/bin/downstreams.sh -d demo_data -k diffComp
 | Name              | Description |  
 | --------------------- | ----------------------- |
 | **-d**                | The working directory for phasing
-| **-k**                | The module to run, should be one of diffIns, diffComp or HaploCNV
+| **-k**                | The module to run, should be one of `diffIns`, `diffComp` or `HaploCNV`
 
 
 ## Output Structure
@@ -44,12 +44,12 @@ CALDER/diffComp/
 | **diffComp.sig.bed**                | a .bed file containing the genomic regions showing significant compartment difference between the two haplotypes
 | **diffComp.sig.wig**                | a .wig file containing the magnitude of compartment differences
 | **phased.diff_rank.bedgraph**                | a .bedgraph file containing the difference of compartment rank at each 10kb bin between 'pat' and 'mat' Hi-C map
-| **random_k=xx.diff_rank.bedgraph**                | a .bedgraph file containing the difference of compartment rank at each 10kb bin between two random (psudo) 'pat' and 'mat' Hi-C map
+| **random_k=xx.diff_rank.bedgraph**                | a .bedgraph file containing the difference of compartment rank at each 10kb bin between two random (pseudo) 'pat' and 'mat' Hi-C map
 
 
-All .bedgraph and .wig files can be view directly through IGV:
+All .bedgraph and .wig files can be viewed directly through IGV:
 
 ![Alt text](./img/IGV_results.png "IGV")
 
 ## Run time:
-For the computational requirement, running diffComp on the xx Hi-C dataset at bin size of 25kb it took **xx minutes** (server information: 40 cores, 64GB Ram, Intel(R) Xeon(R) Silver 4210 CPU @ 2.20GHz). The evaluation was done using a single core although diffComp can be run in a parallel manner.
+For the computational requirement, running HaploCalder on the xx Hi-C dataset at bin size of 25kb it took **xx minutes** (server information: 40 cores, 64GB Ram, Intel(R) Xeon(R) Silver 4210 CPU @ 2.20GHz). The evaluation was done using a single core although HaploCalder can be run in a parallel manner.
