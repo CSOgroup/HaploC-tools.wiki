@@ -10,8 +10,8 @@
 
 # Modules
 * [HaploC](HaploC)
-* [diffIns](diffIns)
-* [diffComp](diffComp)
+* [HaploCI](HaploCI)
+* [HaploCalder](HaploCalder)
 * [HaploCNV](HaploCNV)
 * [phasingBam](PhasingBam)
 * [phasingNewHiC](PhasingNewHiC)
