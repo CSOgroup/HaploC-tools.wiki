@@ -47,9 +47,10 @@ CALDER/diffComp/
 | **random_k=xx.diff_rank.bedgraph**                | a .bedgraph file containing the difference of compartment rank at each 10kb bin between two random (pseudo) 'pat' and 'mat' Hi-C map
 
 
-All .bedgraph and .wig files can be viewed directly through IGV:
+All `.bedgraph` and `.wig` files can be viewed directly through IGV, as exemplified here:
 
-![Alt text](./img/IGV_results.png "IGV")
+
+<img src="https://github.com/user-attachments/assets/37521fc4-6501-4dfd-ad2d-43e7471e5a00" width=90% height=90%>
 
 ## Run time:
 For the computational requirement, running HaploCalder on the xx Hi-C dataset at bin size of 25kb it took **xx minutes** (server information: 40 cores, 64GB Ram, Intel(R) Xeon(R) Silver 4210 CPU @ 2.20GHz). The evaluation was done using a single core although HaploCalder can be run in a parallel manner.
