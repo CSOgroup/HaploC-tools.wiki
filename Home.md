@@ -11,9 +11,6 @@
 ![HaploC-tools schematic](https://github.com/user-attachments/assets/c54ae062-eb4e-4a2e-9b4f-7c276f2e72bf)
 
 
-<img src="./images/HaploC-tools.png" alt="HaploC-tools workflow" width="90%" height="90%">
-
-
 ### Follow the steps below to get started:
 * [Installation](Installation)
 * [Prepare-working-directory](Prepare-working-directory)
