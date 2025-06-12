@@ -142,6 +142,8 @@ if (all(results)) {
 Please ensure you are in the directory containing `HaploC-tools` to install `CALDER` based on its path successfully.
 If all packages are installed and working properly, you should get the "All packages correctly installed!" message, and you can proceed.
 
+HaploC-tools has been tested on Red Hat 9.4 and AlmaLinux 9.3. The installation procedure typically takes less than 15 minutes, depending on the environment manager used (`conda`, `mamba`, `micromamba`, etc...)
+
 ## Next steps
 * [Prepare working directory](Prepare-working-directory)
 * [Run HaploC-tools with slurm](Run-HaploC-tools-with-slurm)
