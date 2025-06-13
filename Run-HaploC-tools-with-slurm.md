@@ -2,7 +2,7 @@ Hi-C data processing is typically computationally intensive. HaploC-tools is mai
 
 ### Example usage on a demo dataset with default settings
 ```
-HaploC-tools/bin/haploc_slurm.sh -d demo_data
+HaploC-tools/bin/haploc_slurm.sh -d /absolute/path/to/demo_data
 ```
 
 When necessary, the memory, CPU core and time setting should be reset based on Hi-C data size and cluster capability. The current memory and CPU setting has been tested for Hi-C dataset with `500M` to `1500M` reads
