@@ -2,7 +2,7 @@ Hi-C data processing is typically computationally intensive. HaploC-tools is mai
 
 ### Example usage on a small demo dataset with default settings
 ```
-HaploC-tools/bin/haploc_cpu.sh -d demo_data
+HaploC-tools/bin/haploc_cpu.sh -d /absolute/path/to/demo_data
 ```
 ### Next steps
 * [Downstream-analysis](Downstream-analysis)
