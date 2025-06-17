@@ -104,11 +104,7 @@ for (pkg in bioconductor_packages) {
 # Install calder
 install.packages("./HaploC-tools/CALDER2/", repos = NULL, type = "source")
 
-```
-
-Then, in the same session you can check that the packages are correctly installed:
-
-```r
+# Check that packages are installed
 
 pkgs <- c(cran_packages, bioconductor_packages, "CALDER")
 
