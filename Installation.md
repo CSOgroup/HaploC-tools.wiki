@@ -25,7 +25,7 @@ This can be saved outside the `HaploC-tools` folder and be used in the following
 conda env create -f HaploC-tools/environments/env_HapCUT2.yml # environment required for HapCUT2-based operations
 conda env create -f HaploC-tools/environments/env_nHapCUT2.yml # environment required for all other operations
 ```
-To fasten up the procedure, you can consider using [mamba](https://mamba.readthedocs.io/en/latest/installation/mamba-installation.html), a drop-in replacement for `conda`.
+To fasten up the procedure, you can consider using [mamba](https://mamba.readthedocs.io/en/latest/installation/mamba-installation.html), a drop-in replacement for `conda`. Notice that in some cases, it may be necessary to set `--channel-priority flexible` to ensure a correct environment installation.
 
 4. Install required R packages under the nHapCUT2 environment:
 
