@@ -141,7 +141,8 @@ if (all(results)) {
 ```
 
 Please ensure you are in the directory containing `HaploC-tools` to install `CALDER` successfully based on its path.
-If all packages are installed and working properly, you should get the "All packages correctly installed!" message, and you can proceed.
+If all packages are installed and working properly, you should get the `All packages correctly installed!` message, and you can proceed.
+In some cases, the installation of certain R packages might fail using the R console due to missing system library dependencies. In those cases, installation can be completed with conda (ex: `conda install r-mass`).
 
 HaploC-tools has been tested on Red Hat 9.4 and AlmaLinux 9.3. The installation procedure typically takes less than 30 minutes, depending on the environment manager used (`conda`, `mamba`, `micromamba`, etc...).
 
