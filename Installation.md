@@ -4,7 +4,7 @@
 2. Download data files required by `HaploC-tools` (1000 Genomes reference panel haplotypes, genomic reference data) and put (or link) it under `HaploC-tools`. The data files can be downloaded from [zenodo](https://zenodo.org/records/10446020).
 
 ```bash
-# Within the HaploC-tools folder run:
+# Within the HaploC-tools folder, run:
 
 wget --content-disposition https://zenodo.org/records/10446020/files/genomicData.tar.gz?download=1
 tar -xvzf genomicData.tar.gz
@@ -20,12 +20,13 @@ tar -xvzf demo_data.tar.gz
 This can be saved outside the `HaploC-tools` folder and be used in the following steps to run an end-to-end analysis.
 
 
-3. Create conda environment with specified dependencies
+3. Create conda environment with specified dependencies. A working `conda` installation is necessary for HaploC-tools.
+
 ```bash
 conda env create -f HaploC-tools/environments/env_HapCUT2.yml # environment required for HapCUT2-based operations
 conda env create -f HaploC-tools/environments/env_nHapCUT2.yml # environment required for all other operations
 ```
-To fasten up the procedure, you can consider using [mamba](https://mamba.readthedocs.io/en/latest/installation/mamba-installation.html), a drop-in replacement for `conda`. Notice that in some cases, it may be necessary to set `--channel-priority flexible` to ensure a correct environment installation.
+To fasten up the procedure, you can consider using [mamba](https://mamba.readthedocs.io/en/latest/installation/mamba-installation.html), a drop-in replacement for `conda`. Notice that in some cases, it may be necessary to set `--channel-priority flexible` to ensure a correct environment installation, depending on the channel priority in your configuration.
 
 4. Install required R packages under the nHapCUT2 environment:
 
@@ -57,13 +58,16 @@ conda activate nHapCUT2
 ```
 
 Next, execute the following:
+```
+conda install -c conda-forge r-base r-essentials r-igraph
+```
+
+Next, you can install the remaining scripts and verify that all the dependencies are met.
 
 ```r
-install_if_needed <- function(package, version = NULL) {
-    if (!require(package, character.only = TRUE)) {
-        if (!is.null(version)) {
-            package <- paste0(package, "_", version)
-        }
+
+install_if_needed <- function(package) {
+    if (!requireNamespace(package, quietly = TRUE)) {
         install.packages(package, dependencies = TRUE)
     }
 }
@@ -72,77 +76,55 @@ if (!requireNamespace("BiocManager", quietly = TRUE)) {
     install.packages("BiocManager")
 }
 
-cran_packages <-
-    c(
-        "R.utils",
-        "doParallel",
-        "ape",
-        "dendextend",
-        "fitdistrplus",
-        "Matrix",
-        "rARPACK",
-        "factoextra",
-        "data.table",
-        "fields",
-        "ggplot2",
-        "strawr"
-    )
+cran_packages <- c(
+    "R.utils", "doParallel", "ape", "dendextend", "fitdistrplus",
+    "Matrix", "rARPACK", "factoextra", "data.table", "fields", 
+    "ggplot2", "strawr"
+)
 
-## Install igraph with conda as it requires specific libraries
-system("conda install conda-forge::r-igraph")
+bioc_packages <- c("GenomicRanges")
 
-bioconductor_packages <- c("GenomicRanges")
-
+# Install CRAN
 for (pkg in cran_packages) {
     install_if_needed(pkg)
 }
 
-for (pkg in bioconductor_packages) {
-    BiocManager::install(pkg)
-}
-
-# Install calder
-install.packages("./HaploC-tools/CALDER2/", repos = NULL, type = "source")
-
-# Check that packages are installed
-
-pkgs <- c(cran_packages, bioconductor_packages, "CALDER")
-
-check_package <- function(package) {
-    if (!require(package, character.only = TRUE)) {
-        cat(sprintf("Package '%s' is not installed.\n", package))
-        return(FALSE)
-    } else {
-        cat(sprintf("Package '%s' is installed. ", package))
-        success <- require(package, character.only = TRUE)
-        if (success) {
-            cat("Loading successful.\n")
-            return(TRUE)
-        } else {
-            cat("Loading failed.\n")
-            return(FALSE)
-        }
+# Install Bioconductor
+for (pkg in bioc_packages) {
+    if (!requireNamespace(pkg, quietly = TRUE)) {
+        BiocManager::install(pkg, ask = FALSE)
     }
 }
 
-# Check each package
-results <- sapply(pkgs, check_package)
+# Install CALDER from source
+install.packages("./HaploC-tools/CALDER2/", repos = NULL, type = "source")
 
-# Print summary
-cat("\nSummary of package checks:\n")
-print(results)
+# Check installed packages
+pkgs <- c(cran_packages, bioc_packages, "CALDER")
+
+results <- sapply(pkgs, function(pkg) {
+    if (!requireNamespace(pkg, quietly = TRUE)) {
+        message(sprintf("Package '%s' is missing.", pkg))
+        return(FALSE)
+    } else {
+        message(sprintf("Package '%s' is installed.", pkg))
+        return(TRUE)
+    }
+})
 
 if (all(results)) {
-    print("All packages correctly installed!")
+    message("All packages successfully installed and loaded.")
 } else {
-    print("Some packages can't be loaded or installed, please check.")
+    message("Some packages are missing or failed to load.")
 }
 
 ```
 
 Please ensure you are in the directory containing `HaploC-tools` to install `CALDER` successfully based on its path.
 If all packages are installed and working properly, you should get the `All packages correctly installed!` message, and you can proceed.
-In some cases, the installation of certain R packages might fail using the R console due to missing system library dependencies. In those cases, installation can be completed with conda (ex: `conda install r-mass`).
+
+In some cases, the installation of certain R packages might fail using the R console due to missing system library dependencies. 
+In those cases, installation can usually be completed with conda (ex: `conda install r-mass`).
 
 HaploC-tools has been tested on Red Hat 9.4 and AlmaLinux 9.3. The installation procedure typically takes less than 30 minutes, depending on the environment manager used (`conda`, `mamba`, `micromamba`, etc...).
 
