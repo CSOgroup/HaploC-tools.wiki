@@ -44,13 +44,10 @@ To fasten up the procedure, you can consider using [mamba](https://mamba.readthe
 * GenomicRanges (>= 1.36.0)
 * ggplot2 (>= 3.3.5)
 * strawr (>= 0.0.9)
-> Also install CALDER R packages under the nHapCUT2 environment:
+* CALDER (custom version, within the folder)
 
-```r
-install.packages("HaploC-tools/CALDER2/", repos = NULL, type = "source")
-```
 
-Packages can be installed and checked with the following steps:
+All R packages can be installed and checked with the following steps:
 
 First, activate the `nHapCUT2` env.
 ```bash
