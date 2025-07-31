@@ -1,6 +1,10 @@
 ## Introduction
 
-HaploCI calculates the difference of insulation at each genomic bin between the two phased Hi-C maps. To compute the insulation score of a genomic bin, we use the distance normalized Hi-C matrix A (a.k.a. the matrix storing observed / expected contact values). The insulation score of a genomic bin is defined as $ins = 0.5-(\text{inter}/\text{total})$, where $`\text{total}=\text{sum}(A_{(j-20:j+20,j-20:j+20)})`$ and $`\text{inter}=2×\text{sum}(A_{(j-20:j,j:j+20)})`$. The differential insulation at a genomic position between the two haplotypes is then defined as: $`\Delta\text{ins}=\text{ins}_{\text{Hap2}}-\text{ins}_{\text{Hap1}}`$
+HaploCI calculates the difference of insulation at each genomic bin between the two phased Hi-C maps. To compute the insulation score of a genomic bin, we use the distance normalized Hi-C matrix A (a.k.a. the matrix storing observed / expected contact values). The insulation score of a genomic bin is defined as: 
+
+$\text{ins} = 0.5-(\text{inter}/\text{total})$, where $`\text{total}=\text{sum}(A_{(j-20:j+20,j-20:j+20)})`$ and $`\text{inter}=2×\text{sum}(A_{(j-20:j,j:j+20)})`$. 
+
+The differential insulation at a genomic position between the two haplotypes is then defined as: $`\Delta\text{ins}=\text{ins}_{\text{Hap2}}-\text{ins}_{\text{Hap1}}`$
 
 ## Usage
 ```
