@@ -1,6 +1,8 @@
 ## Introduction
 
-HaploCalder detects significant differences in chromatin compartment organization between the two haplotypes. It contains three main steps
+HaploCalder detects significant differences in chromatin compartment organization between the two haplotypes. It is a custom version of CALDER2, see [CALDER2](https://github.com/CSOgroup/CALDER2) for more details about sub-compartment calling.
+
+HaploCalder contains three main steps:
 1. Region selection for compartment inference
 2. Bin size selection
 3. Differential compartment calls
