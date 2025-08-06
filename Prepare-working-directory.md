@@ -34,7 +34,7 @@ x=30
 | **maxIS**                | different maximum insert size to be used by HapCUT2
 | **genome_version**                | Version of the reference genome. Currently supported: `hg19` and `mm10`. When using `mm10`, no population phasing will be conducted in HapCUT2. Other genome will be added soon
 | **thread4bwa**                | Number of threads for Hi-C read alignment using bwa
-| **enzyme**                | Cutting enzyme used in the Hi-C experiment. As in `juicer`, we support the following enzymes/mixes: `HindIII`, `NcoI`, `DpnII`, `MboI`,`Sau3AI`,`MseI`,`Arima`.
+| **enzyme**                | Cutting enzyme used in the Hi-C experiment. As in `juicer`, we support the following enzymes/mixes: `HindIII`, `NcoI`, `DpnII`, `MboI`,`Arima`.
 | **sizeGb**                | Split Hi-C fastq files into chunks of at most 5Gb size. Each chunk is then processed in parallel for several of the `HaploC` process
 | **x**                | When calling SNPs, using a subset of Hi-C reads to reach coverage of `x`
 
