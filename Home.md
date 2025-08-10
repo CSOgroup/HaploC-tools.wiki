@@ -17,3 +17,5 @@
 * [Run HaploC-tools with slurm](Run-HaploC-tools-with-slurm)
 * [Run HaploC-tools without slurm](Run-HaploC-tools-without-slurm)
 * [Downstream-analysis](Downstream-analysis)
+
+Demo data to test the tools can be downloaded from https://zenodo.org/records/10446020/files/demo_data.tar.gz?download=1
