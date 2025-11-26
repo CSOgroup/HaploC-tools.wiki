@@ -48,6 +48,3 @@ diffIns/
 
 All `.bedgraph` files can be viewed directly through IGV
 
-## Run time:
-For the computational requirement, running HaploCI on the xx Hi-C dataset at bin size of 25kb it took **xx minutes** (server information: 40 cores, 64GB Ram, Intel(R) Xeon(R) Silver 4210 CPU @ 2.20GHz). The evaluation was done using a single core although HaploCI can be run in a parallel manner.
-
