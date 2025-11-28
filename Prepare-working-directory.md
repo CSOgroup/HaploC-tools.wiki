@@ -39,8 +39,8 @@ phased_resolutions=10000,25000,40000,50000,100000,250000,500000,1000000
 | **enzyme**                | Cutting enzyme used in the Hi-C experiment. As in `juicer`, we support the following enzymes/mixes: `HindIII`, `NcoI`, `DpnII`, `MboI`,`Arima`.
 | **sizeGb**                | Split Hi-C fastq files into chunks of at most 5Gb size. Each chunk is then processed in parallel for several of the `HaploC` process
 | **x**                | When calling SNPs, using a subset of Hi-C reads to reach coverage of `x`
-| **unphased_resolutions**                | Create unphased Hi-C maps at these resolutions. If it is not included in the config file, these resolutions will be included by default: 10000,25000,40000,50000,100000,250000,500000,1000000
-| **phased_resolutions**                | Create phased Hi-C maps at these resolutions. If it is not included in the config file, these resolutions will be included by default: 10000,25000,40000,50000,100000,250000,500000,1000000
+| **unphased_resolutions**                | Create unphased Hi-C maps at these resolutions. If it is not included in the config file, these resolutions will be included by default: 10000,25000,40000,50000,100000,250000,500000,1000000. Important: The 25000, 40000, 50000, and 100000 resolutions are mandatory when running downstream analysis modules.
+| **phased_resolutions**                | Create phased Hi-C maps at these resolutions. If it is not included in the config file, these resolutions will be included by default: 10000,25000,40000,50000,100000,250000,500000,1000000. Important: The 25000, 40000, 50000, and 100000 resolutions are mandatory when running downstream analysis modules.
 
 
 A demo working directory (containing Hi-C reads of chr14 and chr18 from the WSU cell line) can be downloaded from [zenodo](https://zenodo.org/records/10446020) as outlined in the previous section. Follow this [guideline](https://ict.ipbes.net/ipbes-ict-guide/data-and-knowledge-management/technical-guidelines/zenodo) to enable command line download (section V).
