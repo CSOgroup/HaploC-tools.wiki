@@ -1,6 +1,6 @@
 ## Introduction
 
-HaploCalder detects significant differences in chromatin compartment organization between the two haplotypes. It is a custom version of CALDER2, see [CALDER2](https://github.com/CSOgroup/CALDER2) for more details about sub-compartment calling.
+HaploCalder detects differences in chromatin compartment organization between the two haplotypes. It is a custom version of CALDER2, see [CALDER2](https://github.com/CSOgroup/CALDER2) for more details about sub-compartment calling.
 
 HaploCalder contains three main steps:
 1. Region selection for compartment inference
@@ -43,7 +43,7 @@ CALDER/diffComp/
 
 | Name              | Description |  
 | --------------------- | ----------------------- |
-| **diffComp.sig.bed**                | a .bed file containing the genomic regions showing significant compartment difference between the two haplotypes
+| **diffComp.sig.bed**                | a .bed file containing the genomic regions showing compartment difference above the specified threshold between the two haplotypes
 | **diffComp.sig.wig**                | a .wig file containing the magnitude of compartment differences
 | **phased.diff_rank.bedgraph**                | a .bedgraph file containing the difference of compartment rank at each 10kb bin between 'pat' and 'mat' Hi-C map
 | **random_k=xx.diff_rank.bedgraph**                | a .bedgraph file containing the difference of compartment rank at each 10kb bin between two random (pseudo) 'pat' and 'mat' Hi-C map
