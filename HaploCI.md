@@ -6,6 +6,8 @@ $\text{ins} = 0.5-(\text{inter}/\text{total})$, where $`\text{total}=\text{sum}(
 
 The differential insulation at a genomic position between the two haplotypes is then defined as: $`\Delta\text{ins}=\text{ins}_{\text{Hap2}}-\text{ins}_{\text{Hap1}}`$
 
+To estimate the CI differences expected by chance, we implement a shuffling procedure where we shuffle the haplotypes for n=45 times, and recalibrate the phased signal based on that distribution. Please refer to the Method section of our study for a more detailed description of our approach.
+
 ## Usage
 ```
 HaploC-tools/bin/downstreams.sh --help
