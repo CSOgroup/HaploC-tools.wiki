@@ -6,3 +6,5 @@
 * generate phased Hi-C maps from a new Hi-C dataset [phasingNewHiC](PhasingNewHiC)
 
 ### Follow the link of each module to learn details on how to conduct the respective analyses
+
+To learn more about the methodologies used and the strategies we employed to report the most relevant changes, please refer to the Methods section of our paper [link TBA].
