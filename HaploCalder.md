@@ -7,7 +7,7 @@ HaploCalder contains three main steps:
 2. Bin size selection
 3. Differential compartment calls
 
-To estimate the compartment differences expected by chance, we implement a shuffling procedure where we shuffle the haplotypes for n=45 times, and recalibrate the differential compartment signal based on that distribution. Please refer to the Method section of our study for a more detailed description of our approach.
+To estimate the compartment differences expected by chance, we implement a shuffling procedure where we shuffle the haplotypes, creating n=45 random comparisons, and recalibrate the differential compartment signal based on that distribution. Please refer to the Method section of our study for a more detailed description of our approach.
 
 ## Usage
 ```
